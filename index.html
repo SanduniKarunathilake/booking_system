@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIBM EventHub - Event Booking & Management Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">🎯</div>
+                <h1>NIBM Event Hub</h1>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" data-page="overview">
+                    <span class="nav-icon">📊</span>
+                    <span class="nav-label">Overview</span>
+                </a>
+                <a href="#" class="nav-item" data-page="browse">
+                    <span class="nav-icon">🎪</span>
+                    <span class="nav-label">Browse Events</span>
+                </a>
+                <a href="#" class="nav-item" data-page="details">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Event Details</span>
+                </a>
+                <a href="#" class="nav-item" data-page="insights">
+                    <span class="nav-icon">👥</span>
+                    <span class="nav-label">Attendee Insights</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="avatar">SS</div>
+                    <div class="user-info">
+                        <p class="user-name">Sanduni Saumya</p>
+                        <p class="user-role">Event Manager</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <div class="header-left">
+                    <h2 class="page-title">Dashboard</h2>
+                    <p class="page-subtitle">Welcome to NIBM Event Hub</p>
+                </div>
+                <div class="header-right">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search events..." class="search-input">
+                        <span class="search-icon">🔍</span>
+                    </div>
+                    <button class="notification-btn">
+                        <span class="notification-icon">🔔</span>
+                        <span class="notification-badge">3</span>
+                    </button>
+                </div>
+            </header>
+
+            <div class="pages-container">
+                <div class="page" id="overview" style="display: block;">
+                    <div class="page-header">
+                        <h1>Overview Dashboard</h1>
+                        <div class="page-actions">
+                            <button class="btn btn-secondary">Last 30 Days</button>
+                            <button class="btn btn-primary">+ Create Event</button>
+                        </div>
+                    </div>
+
+                    <div class="notifications-section">
+                        <div class="notification-card info">
+                            <span class="notification-icon-large">ℹ️</span>
+                            <div class="notification-content">
+                                <h4>IT Workshop 2025</h4>
+                                <p>Your event goes live in 3 days. 245 registrations so far!</p>
+                            </div>
+                            <button class="notification-close">×</button>
+                        </div>
+                        <div class="notification-card warning">
+                            <span class="notification-icon-large">⚠️</span>
+                            <div class="notification-content">
+                                <h4>Low Attendance Alert</h4>
+                                <p>Business Management Workshop has 40% capacity. Consider extending deadline.</p>
+                            </div>
+                            <button class="notification-close">×</button>
+                        </div>
+                    </div>
+
+                    <div class="metrics-grid">
+                        <div class="metric-card">
+                            <div class="metric-header">
+                                <h3>Total Registrations</h3>
+                                <span class="metric-icon">📝</span>
+                            </div>
+                            <p class="metric-value">856</p>
+                            <p class="metric-change positive">+15% from last month</p>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-header">
+                                <h3>Active Events</h3>
+                                <span class="metric-icon">🎓</span>
+                            </div>
+                            <p class="metric-value">12</p>
+                            <p class="metric-change positive">+2 this week</p>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-header">
+                                <h3>Total Attendance</h3>
+                                <span class="metric-icon">💰</span>
+                            </div>
+                            <p class="metric-value">2.3K</p>
+                            <p class="metric-change positive">+22% from last month</p>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-header">
+                                <h3>Attendee Growth</h3>
+                                <span class="metric-icon">👥</span>
+                            </div>
+                            <p class="metric-value">856</p>
+                            <p class="metric-change positive">+18% from last month</p>
+                        </div>
+                    </div>
+
+                    
+                    <div class="charts-section">
+                        <div class="chart-container">
+                            <div class="chart-header">
+                                <h3>Event Performance</h3>
+                                <p class="chart-subtitle">Bookings trend over the last 6 months</p>
+                            </div>
+                            <div class="chart">
+                                <svg viewBox="0 0 400 200" class="line-chart">
+                                    <polyline points="10,150 70,120 130,100 190,80 250,90 310,60 370,40" 
+                                              fill="none" stroke="#6366f1" stroke-width="3"/>
+                                    <circle cx="10" cy="150" r="4" fill="#6366f1"/>
+                                    <circle cx="70" cy="120" r="4" fill="#6366f1"/>
+                                    <circle cx="130" cy="100" r="4" fill="#6366f1"/>
+                                    <circle cx="190" cy="80" r="4" fill="#6366f1"/>
+                                    <circle cx="250" cy="90" r="4" fill="#6366f1"/>
+                                    <circle cx="310" cy="60" r="4" fill="#6366f1"/>
+                                    <circle cx="370" cy="40" r="4" fill="#6366f1"/>
+                                    <line x1="10" y1="160" x2="370" y2="160" stroke="#e5e7eb" stroke-width="1"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="chart-container">
+                            <div class="chart-header">
+                                <h3>Revenue Breakdown</h3>
+                                <p class="chart-subtitle">By event category</p>
+                            </div>
+                            <div class="chart pie-chart">
+                                <div class="pie-slice" style="--rotation: 0deg; --size: 36%; background: #6366f1;"></div>
+                                <div class="pie-slice" style="--rotation: 129.6deg; --size: 28%; background: #8b5cf6;"></div>
+                                <div class="pie-slice" style="--rotation: 230.4deg; --size: 20%; background: #ec4899;"></div>
+                                <div class="pie-slice" style="--rotation: 302.4deg; --size: 16%; background: #f59e0b;"></div>
+                                <div class="pie-center"></div>
+                            </div>
+                            <div class="pie-legend">
+                                <div class="legend-item">
+                                    <span class="legend-color" style="background: #6366f1;"></span>
+                                    <span>Conferences (36%)</span>
+                                </div>
+                                <div class="legend-item">
+                                    <span class="legend-color" style="background: #8b5cf6;"></span>
+                                    <span>Workshops (28%)</span>
+                                </div>
+                                <div class="legend-item">
+                                    <span class="legend-color" style="background: #ec4899;"></span>
+                                    <span>Seminars (20%)</span>
+                                </div>
+                                <div class="legend-item">
+                                    <span class="legend-color" style="background: #f59e0b;"></span>
+                                    <span>Meetups (16%)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                   
+                    <div class="upcoming-events">
+                        <div class="section-header">
+                            <h3>Upcoming Events</h3>
+                            <a href="#" class="view-all">View All →</a>
+                        </div>
+                        <div class="event-list">
+                            <div class="event-list-item">
+                                <div class="event-date">
+                                    <span class="date-day">28</span>
+                                    <span class="date-month">Nov</span>
+                                </div>
+                                <div class="event-details">
+                                    <h4>IT Workshop 2025</h4>
+                                    <p>NIBM • Galle, Sri Lanka</p>
+                                </div>
+                                <div class="event-stats">
+                                    <span class="stat">👥 245 attendees</span>
+                                    <span class="stat">📍 Galle</span>
+                                </div>
+                                <button class="btn btn-sm btn-secondary">View</button>
+                            </div>
+                            <div class="event-list-item">
+                                <div class="event-date">
+                                    <span class="date-day">05</span>
+                                    <span class="date-month">Dec</span>
+                                </div>
+                                <div class="event-details">
+                                    <h4>Business Management Workshop</h4>
+                                    <p>NIBM • Galle, Sri Lanka</p>
+                                </div>
+                                <div class="event-stats">
+                                    <span class="stat">👥 89 attendees</span>
+                                    <span class="stat">📍 Galle</span>
+                                </div>
+                                <button class="btn btn-sm btn-secondary">View</button>
+                            </div>
+                            <div class="event-list-item">
+                                <div class="event-date">
+                                    <span class="date-day">12</span>
+                                    <span class="date-month">Dec</span>
+                                </div>
+                                <div class="event-details">
+                                    <h4>Student Club Annual Meeting</h4>
+                                    <p>NIBM • Galle, Sri Lanka</p>
+                                </div>
+                                <div class="event-stats">
+                                    <span class="stat">👥 512 attendees</span>
+                                    <span class="stat">📍 Galle</span>
+                                </div>
+                                <button class="btn btn-sm btn-secondary">View</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="page" id="browse" style="display: none;">
+                    <div class="page-header">
+                        <h1>Browse Events</h1>
+                        <div class="page-actions">
+                            <button class="btn btn-secondary" id="toggle-view">📋 List View</button>
+                            <button class="btn btn-primary">+ Create Event</button>
+                        </div>
+                    </div>
+
+                    <div class="filters-section">
+                        <div class="filter-group">
+                            <label>Event Type</label>
+                            <select class="filter-select" id="type-filter">
+                                <option value="">All Types</option>
+                                <option value="IT Workshop">IT Workshop</option>
+                                <option value="Business Management">Business Management</option>
+                                <option value="Student Club">Student Club</option>
+                                <option value="Annual Event">Annual Event</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>Date Range</label>
+                            <select class="filter-select" id="date-filter">
+                                <option value="">All Dates</option>
+                                <option value="upcoming">Upcoming</option>
+                                <option value="this-month">This Month</option>
+                                <option value="next-month">Next Month</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>Location</label>
+                            <select class="filter-select" id="location-filter">
+                                <option value="">NIBM, Galle</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="events-grid" id="events-grid">
+                    </div>
+                </div>
+
+                <div class="page" id="details" style="display: none;">
+                    <div class="page-header">
+                        <h1>Event Details</h1>
+                        <div class="page-actions">
+                            <button class="btn btn-secondary">Edit Event</button>
+                            <button class="btn btn-primary">Download Report</button>
+                        </div>
+                    </div>
+
+                    <div class="event-details-container">
+                        
+                        <div class="event-header-detail">
+                                <div class="event-hero" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <div class="event-header-content">
+                                <h1>IT Workshop 2025</h1>
+                                <p class="event-subtitle">Comprehensive IT Skills Development</p>
+                                <div class="event-meta">
+                                    <span>📅 November 28, 2025</span>
+                                    <span>⏰ 9:00 AM - 5:00 PM</span>
+                                    <span>📍 NIBM, Galle, Sri Lanka</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="details-grid">
+                            <div class="details-main">
+                                <div class="key-metrics">
+                                    <div class="key-metric">
+                                        <span class="metric-label">Total Attendees</span>
+                                        <p class="metric-large">245</p>
+                                        <p class="metric-description">capacity 78%</p>
+                                    </div>
+                                    <div class="key-metric">
+                                        <span class="metric-label">Ticket Sales</span>
+                                        <p class="metric-large">12,500</p>
+                                        <p class="metric-description">registrations</p>
+                                    </div>
+                                    <div class="key-metric">
+                                        <span class="metric-label">Booking Rate</span>
+                                        <p class="metric-large">68%</p>
+                                        <p class="metric-description">of total registrations</p>
+                                    </div>
+                                    <div class="key-metric">
+                                        <span class="metric-label">Avg. Rating</span>
+                                        <p class="metric-large">4.8</p>
+                                        <p class="metric-description">out of 5.0</p>
+                                    </div>
+                                </div>
+
+                                <section class="detail-section">
+                                    <h3>Event Description</h3>
+                                    <p>Join us for the most comprehensive IT workshop of 2025! This workshop brings together industry professionals, developers, and technology enthusiasts to explore practical IT skills and cutting-edge technologies.</p>
+                                    <p>This workshop features hands-on training sessions, technical demonstrations, expert consultations, and networking opportunities with industry leaders.</p>
+                                </section>
+
+                                
+                                <section class="detail-section">
+                                    <h3>Attendee Breakdown</h3>
+                                    <div class="breakdown-chart">
+                                        <div class="breakdown-item">
+                                            <div class="breakdown-bar">
+                                                <div class="bar-fill" style="width: 65%; background: #6366f1;"></div>
+                                            </div>
+                                            <span>Registered: 245</span>
+                                        </div>
+                                        <div class="breakdown-item">
+                                            <div class="breakdown-bar">
+                                                <div class="bar-fill" style="width: 45%; background: #8b5cf6;"></div>
+                                            </div>
+                                            <span>Checked-in: 156</span>
+                                        </div>
+                                        <div class="breakdown-item">
+                                            <div class="breakdown-bar">
+                                                <div class="bar-fill" style="width: 25%; background: #ec4899;"></div>
+                                            </div>
+                                            <span>Completed: 89</span>
+                                        </div>
+                                    </div>
+                                </section>
+
+                                
+                                <section class="detail-section">
+                                    <h3>Sort Attendees By</h3>
+                                    <div class="sort-options">
+                                        <button class="sort-btn active">Date (Recent)</button>
+                                        
+                                        <button class="sort-btn">Name (A-Z)</button>
+                                        <button class="sort-btn">Registration Status</button>
+                                    </div>
+                                </section>
+                            </div>
+
+                          
+                            <aside class="details-sidebar">
+                                <div class="sidebar-card">
+                                    <h4>Event Status</h4>
+                                    <div class="status-badge active">Active</div>
+                                    <p>Event is live and accepting registrations</p>
+                                </div>
+
+                                <div class="sidebar-card">
+                                    <h4>Quick Stats</h4>
+                                    <ul class="stats-list">
+                                        <li><span>Views:</span> <strong>3,245</strong></li>
+                                        <li><span>Click-throughs:</span> <strong>456</strong></li>
+                                        <li><span>Conversion:</span> <strong>2.1%</strong></li>
+                                        <li><span>Avg. Rating:</span> <strong>4.8/5</strong></li>
+                                    </ul>
+                                </div>
+
+                                <div class="sidebar-card">
+                                    <h4>Share Event</h4>
+                                    <div class="share-buttons">
+                                        <button class="share-btn" title="Share on Twitter">𝕏</button>
+                                        <button class="share-btn" title="Share on Facebook">f</button>
+                                        <button class="share-btn" title="Share on LinkedIn">in</button>
+                                        <button class="share-btn" title="Copy Link">🔗</button>
+                                    </div>
+                                </div>
+                            </aside>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <div class="page" id="insights" style="display: none;">
+                    <div class="page-header">
+                        <h1>Attendee Insights</h1>
+                        <div class="page-actions">
+                            <button class="btn btn-secondary">Last 30 Days</button>
+                            <button class="btn btn-primary">Export Report</button>
+                        </div>
+                    </div>
+
+                    
+                    <div class="insights-grid">
+                      
+                        <div class="insight-card">
+                            <div class="chart-header">
+                                <h3>Age Distribution</h3>
+                                <p class="chart-subtitle">Attendee demographics</p>
+                            </div>
+                            <div class="age-bars">
+                                <div class="age-bar-item">
+                                    <span class="age-label">18-24</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 15%; background: #6366f1;"></div>
+                                    </div>
+                                    <span class="bar-value">156</span>
+                                </div>
+                                <div class="age-bar-item">
+                                    <span class="age-label">25-34</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 35%; background: #8b5cf6;"></div>
+                                    </div>
+                                    <span class="bar-value">412</span>
+                                </div>
+                                <div class="age-bar-item">
+                                    <span class="age-label">35-44</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 28%; background: #d946ef;"></div>
+                                    </div>
+                                    <span class="bar-value">325</span>
+                                </div>
+                                <div class="age-bar-item">
+                                    <span class="age-label">45-54</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 18%; background: #ec4899;"></div>
+                                    </div>
+                                    <span class="bar-value">210</span>
+                                </div>
+                                <div class="age-bar-item">
+                                    <span class="age-label">55+</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 10%; background: #f43f5e;"></div>
+                                    </div>
+                                    <span class="bar-value">115</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="insight-card">
+                            <div class="chart-header">
+                                <h3>Location Distribution</h3>
+                                <p class="chart-subtitle">Top cities by attendance</p>
+                            </div>
+                            <div class="location-bars">
+                                <div class="location-bar-item">
+                                    <span class="location-label">San Francisco</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 45%; background: #6366f1;"></div>
+                                    </div>
+                                    <span class="bar-value">520</span>
+                                </div>
+                                <div class="location-bar-item">
+                                    <span class="location-label">New York</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 32%; background: #8b5cf6;"></div>
+                                    </div>
+                                    <span class="bar-value">380</span>
+                                </div>
+                                <div class="location-bar-item">
+                                    <span class="location-label">Boston</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 22%; background: #d946ef;"></div>
+                                    </div>
+                                    <span class="bar-value">265</span>
+                                </div>
+                                <div class="location-bar-item">
+                                    <span class="location-label">Seattle</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 15%; background: #ec4899;"></div>
+                                    </div>
+                                    <span class="bar-value">178</span>
+                                </div>
+                                <div class="location-bar-item">
+                                    <span class="location-label">Remote</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 8%; background: #f43f5e;"></div>
+                                    </div>
+                                    <span class="bar-value">95</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="insight-card full-width">
+                            <div class="chart-header">
+                                <h3>Top Interests</h3>
+                                <p class="chart-subtitle">What attendees are interested in</p>
+                            </div>
+                            <div class="tags-container">
+                                <div class="tag" style="font-size: 24px;">AI & Machine Learning</div>
+                                <div class="tag" style="font-size: 20px;">Cloud Computing</div>
+                                <div class="tag" style="font-size: 18px;">Web Development</div>
+                                <div class="tag" style="font-size: 16px;">Cybersecurity</div>
+                                <div class="tag" style="font-size: 22px;">Data Science</div>
+                                <div class="tag" style="font-size: 14px;">DevOps</div>
+                                <div class="tag" style="font-size: 19px;">Blockchain</div>
+                                <div class="tag" style="font-size: 15px;">IoT</div>
+                                <div class="tag" style="font-size: 21px;">Mobile Apps</div>
+                                <div class="tag" style="font-size: 17px;">Startup Tools</div>
+                            </div>
+                        </div>
+
+                        <div class="insight-card">
+                            <div class="chart-header">
+                                <h3>Engagement Trends</h3>
+                                <p class="chart-subtitle">Weekly registration and check-ins</p>
+                            </div>
+                            <div class="engagement-chart">
+                                <svg viewBox="0 0 350 180" class="line-chart-double">
+                                    <line x1="30" y1="160" x2="330" y2="160" stroke="#e5e7eb" stroke-width="1"/>
+                                    <polyline points="30,140 65,130 100,110 135,95 170,80 205,70 240,65 275,60 310,55" 
+                                              fill="none" stroke="#6366f1" stroke-width="2"/>
+                                    <polyline points="30,155 65,150 100,135 135,125 170,110 205,100 240,95 275,90 310,85" 
+                                              fill="none" stroke="#8b5cf6" stroke-width="2"/>
+                                    <text x="30" y="175" font-size="11" text-anchor="middle">W1</text>
+                                    <text x="65" y="175" font-size="11" text-anchor="middle">W2</text>
+                                    <text x="100" y="175" font-size="11" text-anchor="middle">W3</text>
+                                    <text x="135" y="175" font-size="11" text-anchor="middle">W4</text>
+                                    <text x="170" y="175" font-size="11" text-anchor="middle">W5</text>
+                                    <text x="205" y="175" font-size="11" text-anchor="middle">W6</text>
+                                    <text x="240" y="175" font-size="11" text-anchor="middle">W7</text>
+                                    <text x="275" y="175" font-size="11" text-anchor="middle">W8</text>
+                                    <text x="310" y="175" font-size="11" text-anchor="middle">W9</text>
+                                </svg>
+                                <div class="engagement-legend">
+                                    <div class="legend-item">
+                                        <span class="legend-dot" style="background: #6366f1;"></span>
+                                        <span>Registrations</span>
+                                    </div>
+                                    <div class="legend-item">
+                                        <span class="legend-dot" style="background: #8b5cf6;"></span>
+                                        <span>Check-ins</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        
+                        <div class="insight-card">
+                            <div class="chart-header">
+                                <h3>Retention Metrics</h3>
+                                <p class="chart-subtitle">Attendee return rates</p>
+                            </div>
+                            <div class="retention-stats">
+                                <div class="retention-item">
+                                    <div class="retention-circle" style="background: conic-gradient(#6366f1 0deg 234deg, #e5e7eb 234deg);">
+                                        <span>65%</span>
+                                    </div>
+                                    <p>First-time Attendees</p>
+                                </div>
+                                <div class="retention-item">
+                                    <div class="retention-circle" style="background: conic-gradient(#8b5cf6 0deg 126deg, #e5e7eb 126deg);">
+                                        <span>35%</span>
+                                    </div>
+                                    <p>Returning Attendees</p>
+                                </div>
+                                <div class="retention-item">
+                                    <div class="retention-circle" style="background: conic-gradient(#d946ef 0deg 108deg, #e5e7eb 108deg);">
+                                        <span>30%</span>
+                                    </div>
+                                    <p>Likely to Return</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
